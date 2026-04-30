@@ -62,17 +62,17 @@ Alloomi can generate various visual artifacts to help you understand and present
 - Surveys
 - Documents
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/06e03a94-fcb9-4c1f-a44d-601e910e343c" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/06e03a94-fcb9-4c1f-a44d-601e910e343c" />
 
 You can preview and interact with generated artifacts directly in the chat.
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/97603e1b-2b88-4eab-b84f-bb208d95a79a" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/97603e1b-2b88-4eab-b84f-bb208d95a79a" />
 
 ### File Analysis
 
 Upload files directly in the chat and ask Alloomi to analyze, summarize, or extract information from them.
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/a08af846-c32d-4b79-8349-fe8964f6927c" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/a08af846-c32d-4b79-8349-fe8964f6927c" />
 
 ### Source References
 
@@ -106,7 +106,7 @@ For certain topics, you can continue exploring:
 
 ## Example Conversations
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/51e3675d-732a-432b-8ed7-5d856acadf7e" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/51e3675d-732a-432b-8ed7-5d856acadf7e" />
 
 ### Basic Questions
 
