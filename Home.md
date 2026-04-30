@@ -57,7 +57,7 @@ pnpm tauri:dev
 
 ## Documentation
 
-> 📖 [Detailed documentation is available here](https://alloomi.ai/docs).
+> 📖 [Detailed documentation is available here](https://alloomi.ai/docs)
 
 ## Community
 
