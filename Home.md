@@ -51,36 +51,6 @@ pnpm install
 pnpm tauri:dev
 ```
 
-## Features
-
-### Proactive Awareness
-
-- **📡 Signal Monitoring** — monitors signals across Slack, Email, Calendar, Documents and alerts you proactively before issues escalate
-- **🧠 Long-Term Memory** — persistent knowledge graphs of people, projects, and decisions; remembers context even months later
-- **🎯 95% Noise Filtering** — hundreds of daily messages refined into one focused panel; tells you what you should act on
-- **⚡ Autonomous Execution** — drafts replies, schedules meetings, generates reports, tracks and validates results end-to-end; supports **scheduled tasks** (cron-like recurring jobs) and **proactively triggered tasks** (event-driven actions based on signals from Slack, Email, Calendar, etc.)
-
-### Instant Preview
-
-- **Documents** — Docx, DOC, ODT, RTF
-- **Spreadsheets** — Xlsx, XLS, CSV, ODS
-- **Presentations** — PPTx, PPT, ODP
-- **PDF** — PDF files with full rendering
-- **Images** — JPG, PNG, GIF, SVG, WebP, BMP
-- **Code** — Syntax-highlighted preview for JS, TS, Python, Go, Rust, and 20+ languages and HTML preview with live rendering
-
-### Multi-Platform Access
-
-- **Messaging Apps** — Telegram, WhatsApp, iMessage, QQ, Feishu, Weixin, Dingtalk integrations with message fetching, sending, file attachments, and real-time sync
-- **Desktop Apps** — Native apps for Windows, macOS, and Linux with keyboard shortcuts and system tray
-
-### Enterprise-Grade Security
-
-- AES-256 end-to-end encryption
-- Hardware-isolated processing environments (no public gateways)
-- Zero training commitments — your data never trains public AI models
-- Local-first architecture
-
 ## Technical Architecture
 
 <img src="screenshots/components.png" alt="Components" style="width:100%; border:1px solid #ddd; border-radius:8px;">
