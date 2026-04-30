@@ -51,35 +51,6 @@ pnpm install
 pnpm tauri:dev
 ```
 
-## Screenshots
-
-<table align="center">
-<tr>
-<td><img src="screenshots/app/docx.gif" alt="Docx" style="border:1px solid #ddd; border-radius:8px;"></td>
-<td><img src="screenshots/app/excel.gif" alt="Excel" style="border:1px solid #ddd; border-radius:8px;"></td>
-</tr>
-<tr>
-<td colspan="2" align="center">Document Previews (Docx, Excel)</td>
-</tr>
-<tr>
-<td><img src="screenshots/app/website.gif" alt="Website Generation" style="border:1px solid #ddd; border-radius:8px;"></td>
-<td><img src="screenshots/app/connectors.gif" alt="Connectors" style="border:1px solid #ddd; border-radius:8px;"></td>
-</tr>
-<tr>
-<td align="center">Website Generation</td>
-<td align="center">Multiple Connectors</td>
-</tr>
-<tr>
-<td><img src="screenshots/app/automation.gif" alt="Automation" style="border:1px solid #ddd; border-radius:8px;"></td>
-<td><img src="screenshots/app/library.gif" alt="Library" style="border:1px solid #ddd; border-radius:8px;"></td>
-</tr>
-<tr>
-<td colspan="2" align="center">Automation & Cron Jobs | Library Gallery</td>
-</tr>
-</table>
-
-> More demos can be found [here](https://alloomi.ai/docs/alloomi/use-cases/industry-intelligence)
-
 ## Features
 
 ### Proactive Awareness
