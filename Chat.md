@@ -43,11 +43,11 @@ In the Alloomi chat, type your questions or requests directly. Through conversat
 
 Alloomi has access to 200+ skills to help you accomplish various tasks. When you ask for something that requires specific expertise, Alloomi will automatically select the appropriate skills. [Browse all Skills →](/docs/alloomi/skills)
 
-<img width="1492" height="936" alt="image" src="https://github.com/user-attachments/assets/d2a3e222-e6b9-46ea-9a80-654b4593d9bd" />
+<img width="1092" height="566" alt="image" src="https://github.com/user-attachments/assets/d2a3e222-e6b9-46ea-9a80-654b4593d9bd" />
 
 You can also manually select skills from the message composer when needed.
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/05f969fc-536b-4a07-874b-4a0cb5f5d7cb" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/05f969fc-536b-4a07-874b-4a0cb5f5d7cb" />
 
 ### Artifacts
 
