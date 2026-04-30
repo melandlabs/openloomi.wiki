@@ -1,5 +1,3 @@
-# Chat
-
 Interact with Alloomi through natural conversation. Ask questions, give commands, or request complex tasks—all in plain language.
 
 ---
