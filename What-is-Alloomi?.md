@@ -54,13 +54,13 @@ When you connect your messaging platforms and integrations to Alloomi, you don�
 
 Behind the scenes, Alloomi runs a background agent on a continuous sync loop, actively gathering information from all your connected sources. An agent without this loop can only respond based on stale context. With it, every conversation—and every moment—makes Alloomi smarter and more aligned with you. When you create a custom agent role in Alloomi to handle one-off or scheduled tasks, this brain acts as the orchestrator, dramatically improving execution quality.
 
-<img width="1650" height="1038" alt="image" src="https://github.com/user-attachments/assets/c7c0672d-9f11-4158-be47-54f19d9b2450" />
+<img width="1650" height="938" alt="image" src="https://github.com/user-attachments/assets/c7c0672d-9f11-4158-be47-54f19d9b2450" />
 
 ### A Complete Intelligence Loop: From Perception to Action
 
 Alloomi implements a full “Receive → Process → Remember → Understand → Serve” loop—mirroring how a capable human colleague operates:
 
-<img width="1538" height="512" alt="image" src="https://github.com/user-attachments/assets/6513d529-e00c-4e39-8740-a9d75875352f" />
+<img width="1538" height="412" alt="image" src="https://github.com/user-attachments/assets/6513d529-e00c-4e39-8740-a9d75875352f" />
 
 ### Memory That Compounds Over Time
 Inside Alloomi, memory is layered into multiple levels of abstraction:
