@@ -112,19 +112,19 @@ For certain topics, you can continue exploring:
 
 Ask "What is Alloomi"
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/e5b4c277-633a-4f3a-a8ac-c7bcf4aa6c8d" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/e5b4c277-633a-4f3a-a8ac-c7bcf4aa6c8d" />
 
 ### Project Status
 
 Ask "What's the latest update on Project X this week?"
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/6af4d474-4d4b-4371-bd34-a604104b85a9" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/6af4d474-4d4b-4371-bd34-a604104b85a9" />
 
 ### Report Generation
 
 Ask Alloomi "Please write me a weekly report on the progress of all projects over the past week."
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/ca54bd73-4831-496b-97bd-db5ed85dcb85" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/ca54bd73-4831-496b-97bd-db5ed85dcb85" />
 
 ### App/Website Generation
 
@@ -132,9 +132,9 @@ Ask Alloomi to create a product page, landing page, or any web content for you. 
 
 Ask "Create a product page for my AI podcast app"
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/95550994-e7d9-4109-8a93-3286695d6882" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/95550994-e7d9-4109-8a93-3286695d6882" />
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/6e5157f3-cf91-4fc1-94d5-995f4faee2a7" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/6e5157f3-cf91-4fc1-94d5-995f4faee2a7" />
 
 ---
 
@@ -142,8 +142,8 @@ Ask "Create a product page for my AI podcast app"
 
 You can create a new chat around a specific topic or review past discussions on that topic.
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/aa42b2f2-ba31-4bcb-90ed-36035afdc800" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/aa42b2f2-ba31-4bcb-90ed-36035afdc800" />
 
 You can find your chat history here.
 
-<img width="3024" height="1666" alt="image" src="https://github.com/user-attachments/assets/a1909bd6-9475-4025-8afc-3ca50cec8c80" />
+<img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/a1909bd6-9475-4025-8afc-3ca50cec8c80" />
