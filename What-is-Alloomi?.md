@@ -44,119 +44,15 @@ Describe your needs in plain language; Alloomi automatically understands intent 
 
 Use Alloomi directly inside Telegram, WhatsApp, iMessage, QQ, and Feishu—no separate app required. Assign tasks, get alerts, and receive results right where your conversations already happen. [Learn more →](/docs/alloomi/messaging-apps)
 
-### 🛠️ 200+ Skills — Rich Execution Capabilities
+## What Makes Alloomi Different?
 
-From code generation to PDF creation, data analysis to browser automation—Alloomi's Skills ecosystem covers every work scenario and keeps expanding. [See all Skills →](/docs/alloomi/skills)
+Most AI assistants are workflow tools—you give commands, they execute tasks, with no knowledge of who you are. Sometimes they surprise you in ways you didn’t expect. But usually, most of the time, they frustrate you, filled with uncertainty, and accompanied by issues of context, memory, cost, and security.
 
-<div
-  style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "16px" }}
->
-  <span
-    style={{
-      background: "rgba(19,64,143,0.08)",
-      border: "1px solid rgba(19,64,143,0.2)",
-      color: "#13408f",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    📊 Data Analysis
-  </span>
-  <span
-    style={{
-      background: "rgba(19,64,143,0.08)",
-      border: "1px solid rgba(19,64,143,0.2)",
-      color: "#13408f",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    💻 Code Generation
-  </span>
-  <span
-    style={{
-      background: "rgba(185,88,10,0.08)",
-      border: "1px solid rgba(185,88,10,0.2)",
-      color: "#b9580a",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    📄 Document Creation
-  </span>
-  <span
-    style={{
-      background: "rgba(16,185,129,0.09)",
-      border: "1px solid rgba(16,185,129,0.25)",
-      color: "#059669",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    🌐 Web Automation
-  </span>
-  <span
-    style={{
-      background: "rgba(124,58,237,0.09)",
-      border: "1px solid rgba(124,58,237,0.2)",
-      color: "#6d28d9",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    🎨 Image Generation
-  </span>
-  <span
-    style={{
-      background: "rgba(6,182,212,0.08)",
-      border: "1px solid rgba(6,182,212,0.2)",
-      color: "#0891b2",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    📧 Email Writing
-  </span>
-  <span
-    style={{
-      background: "rgba(19,64,143,0.08)",
-      border: "1px solid rgba(19,64,143,0.2)",
-      color: "#13408f",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    🔍 Deep Research
-  </span>
-  <span
-    style={{
-      background: "rgba(185,88,10,0.08)",
-      border: "1px solid rgba(185,88,10,0.2)",
-      color: "#b9580a",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-    }}
-  >
-    📑 PPT Creation
-  </span>
-  <span
-    style={{
-      border: "1px solid #e5e7eb",
-      color: "#64748b",
-      padding: "5px 13px",
-      borderRadius: "20px",
-      fontSize: "12px",
-      fontStyle: "italic",
-    }}
-  >
-    +200 more skills...
-  </span>
-</div>
+Alloomi is different: it’s a proactive digital partner that watches, learns, remembers, and acts on your behalf. The difference is architectural.
+
+When you connect your messaging platforms and integrations to Alloomi, you don’t just chat with it through Telegram, WhatsApp, and other apps—you also sync everything with your permission: raw messages, meetings, emails, tweets, calendar events, voice calls, and any notes or ideas you’ve captured. All of this—including your conversations with Alloomi itself—becomes the single source of truth for Alloomi’s brain.
+
+Behind the scenes, Alloomi runs a background agent on a continuous sync loop, actively gathering information from all your connected sources. An agent without this loop can only respond based on stale context. With it, every conversation—and every moment—makes Alloomi smarter and more aligned with you. When you create a custom agent role in Alloomi to handle one-off or scheduled tasks, this brain acts as the orchestrator, dramatically improving execution quality.
+
+<img width="1650" height="1538" alt="image" src="https://github.com/user-attachments/assets/c7c0672d-9f11-4158-be47-54f19d9b2450" />
+
