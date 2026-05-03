@@ -1,9 +1,3 @@
----
-title: "Engineering Daily Sync"
-description: "Automated dev reports and issue sync to Linear — every night at 10 PM"
-icon: "FaLightbulb"
----
-
 # Engineering Daily Sync
 
 ## Automated Dev Reports + Issue Sync to Linear — Every Night

@@ -1,9 +1,3 @@
----
-title: "Industry Intelligence Automation"
-description: "Stay ahead of AI product trends 24/7 — set up once, runs forever"
-icon: "FaLightbulb"
----
-
 # Industry Intelligence Automation
 
 ## Stay Ahead of AI Product Trends 24/7

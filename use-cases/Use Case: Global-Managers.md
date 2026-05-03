@@ -1,9 +1,3 @@
----
-title: "Global Managers"
-description: "Never miss a critical signal across time zones"
-icon: "FaLightbulb"
----
-
 # Global Managers
 
 ## Never Miss a Critical Signal Across Time Zones

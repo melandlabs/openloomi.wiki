@@ -1,9 +1,3 @@
----
-title: "Founders & Salespeople"
-description: "One person does the work of many, at scale"
-icon: "FaLightbulb"
----
-
 # Founders & Salespeople
 
 ## One Person Does the Work of Many, at Scale
